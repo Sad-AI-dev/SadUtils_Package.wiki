@@ -6,11 +6,33 @@ MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{625E6B9D-D2F3-441C-B844-C30E5AF7993D}"
 	ProjectSection(SolutionItems) = preProject
 		Home.md = Home.md
+		_Sidebar.md = _Sidebar.md
 	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Templates", "Templates", "{A55178B7-32C9-4E5B-8B56-33BF62B610C9}"
+	ProjectSection(SolutionItems) = preProject
+		Templates\ClassTemplate.md = Templates\ClassTemplate.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "View", "View", "{C48ED035-3DEF-410A-BF09-1FE486D3B4A1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Data", "Data", "{6B54FD9B-6757-45E9-AC03-6AB779D18BCE}"
+	ProjectSection(SolutionItems) = preProject
+		Data\IMouseInputProvider.md = Data\IMouseInputProvider.md
+		Data\UnityDictionary.md = Data\UnityDictionary.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Model", "Model", "{BEE237C6-D88A-4F83-BFB8-59C44325046B}"
 EndProject
 Global
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A55178B7-32C9-4E5B-8B56-33BF62B610C9} = {625E6B9D-D2F3-441C-B844-C30E5AF7993D}
+		{C48ED035-3DEF-410A-BF09-1FE486D3B4A1} = {625E6B9D-D2F3-441C-B844-C30E5AF7993D}
+		{6B54FD9B-6757-45E9-AC03-6AB779D18BCE} = {625E6B9D-D2F3-441C-B844-C30E5AF7993D}
+		{BEE237C6-D88A-4F83-BFB8-59C44325046B} = {625E6B9D-D2F3-441C-B844-C30E5AF7993D}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {1B71B3D4-D7AB-4C05-8364-CFC600B09E75}

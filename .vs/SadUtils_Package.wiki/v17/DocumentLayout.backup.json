@@ -1,7 +1,12 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\Files\\GitRepos\\SadUtils_Package.wiki\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{625E6B9D-D2F3-441C-B844-C30E5AF7993D}|Solution Items{625E6B9D-D2F3-441C-B844-C30E5AF7993D}|D:\\Files\\GitRepos\\SadUtils_Package.wiki\\Home.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{625E6B9D-D2F3-441C-B844-C30E5AF7993D}|Solution Items{625E6B9D-D2F3-441C-B844-C30E5AF7993D}|solutionrelative:Home.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +14,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 271,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.md",
+              "DocumentMoniker": "D:\\Files\\GitRepos\\SadUtils_Package.wiki\\Home.md",
+              "RelativeDocumentMoniker": "Home.md",
+              "ToolTip": "D:\\Files\\GitRepos\\SadUtils_Package.wiki\\Home.md",
+              "RelativeToolTip": "Home.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2024-10-14T12:49:30.305Z",
+              "EditorCaption": ""
             }
           ]
         }
