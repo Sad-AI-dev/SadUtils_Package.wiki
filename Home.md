@@ -16,18 +16,18 @@ The scripts within the package can be divided into 3 categories, these are:
 Use the sidebar to navigate to an entry or find the page in the list below.
 
 ## Data
-### [IMouseInputProvider](iMouseInputProvider)
-### [UnityDictionary](unityDictionary)
+- [IMouseInputProvider](iMouseInputProvider)
+- [UnityDictionary](unityDictionary)
 
 ## Model
-### [InputProviderFactory](inputProviderFactory)
-### [LegacyInputProvider](legacyInputProvider)
-### [LookAt2D](lookAt2D)
-### [NewInputProvider](newInputProvider)
-### [Singleton](singleton)
+- [InputProviderFactory](inputProviderFactory)
+- [LegacyInputProvider](legacyInputProvider)
+- [LookAt2D](lookAt2D)
+- [NewInputProvider](newInputProvider)
+- [Singleton](singleton)
 
 ## View
-### [ButtonTransition](buttonTransition)
-### [ButtonVisualData](buttonVisualData)
-### [SadButton](sadButton)
-### [TabController](tabController)
+- [ButtonTransition](buttonTransition)
+- [ButtonVisualData](buttonVisualData)
+- [SadButton](sadButton)
+- [TabController](tabController)
