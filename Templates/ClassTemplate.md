@@ -1,31 +1,29 @@
-# Class Name
+# Class Name<T>
 [Home](home) | [Source](link_to_original_script)
-*class in: [namespace] /*
+*class in: `namespace` /*
  *Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)*  
 *Implements interfaces: [Interface name](link), [other](link)*
 
-# Description
+## Description
 Short Description.  
 
 Picture goes here if applicable.
 
 ## Constructors
 
-- (parameter name *type*[= default value])
+- **Class name**(parameter name *type*[= default value])
 Description.
 
 ## Properties
 
-- *private/public* **variable name** *type*  
+- *private/public* **variable name** *type* { get }  
 Description.
 
 ### Property Category
 Short description.
 
-- *private/public* **enum name** *enum*
+- *private/public* **variable name** *type* { get }  
 Description.
-It has [num] modes:
-	- *mode name*: description.
 
 ## Editor Properties
 The following features can be found in the editor.

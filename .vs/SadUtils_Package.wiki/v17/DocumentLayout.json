@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "D:\\Files\\GitRepos\\SadUtils_Package.wiki\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A55178B7-32C9-4E5B-8B56-33BF62B610C9}|NewFolder1{A55178B7-32C9-4E5B-8B56-33BF62B610C9}|D:\\Files\\GitRepos\\SadUtils_Package.wiki\\Templates\\ClassTemplate.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
-      "RelativeMoniker": "D:0:0:{A55178B7-32C9-4E5B-8B56-33BF62B610C9}|NewFolder1{A55178B7-32C9-4E5B-8B56-33BF62B610C9}|solutionrelative:Templates\\ClassTemplate.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+      "AbsoluteMoniker": "D:0:0:{A55178B7-32C9-4E5B-8B56-33BF62B610C9}|Templates{A55178B7-32C9-4E5B-8B56-33BF62B610C9}|D:\\Files\\GitRepos\\SadUtils_Package.wiki\\Templates\\EnumTemplate.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A55178B7-32C9-4E5B-8B56-33BF62B610C9}|Templates{A55178B7-32C9-4E5B-8B56-33BF62B610C9}|solutionrelative:Templates\\EnumTemplate.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6B54FD9B-6757-45E9-AC03-6AB779D18BCE}|NewFolder1{6B54FD9B-6757-45E9-AC03-6AB779D18BCE}|D:\\Files\\GitRepos\\SadUtils_Package.wiki\\Data\\UnityDictionary.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
-      "RelativeMoniker": "D:0:0:{6B54FD9B-6757-45E9-AC03-6AB779D18BCE}|NewFolder1{6B54FD9B-6757-45E9-AC03-6AB779D18BCE}|solutionrelative:Data\\UnityDictionary.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+      "AbsoluteMoniker": "D:0:0:{A55178B7-32C9-4E5B-8B56-33BF62B610C9}|Templates{A55178B7-32C9-4E5B-8B56-33BF62B610C9}|D:\\Files\\GitRepos\\SadUtils_Package.wiki\\Templates\\ClassTemplate.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A55178B7-32C9-4E5B-8B56-33BF62B610C9}|Templates{A55178B7-32C9-4E5B-8B56-33BF62B610C9}|solutionrelative:Templates\\ClassTemplate.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{625E6B9D-D2F3-441C-B844-C30E5AF7993D}|Solution Items{625E6B9D-D2F3-441C-B844-C30E5AF7993D}|D:\\Files\\GitRepos\\SadUtils_Package.wiki\\Home.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
@@ -25,10 +25,6 @@
           "SelectedChildIndex": 2,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            },
-            {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Home.md",
@@ -39,33 +35,40 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
               "WhenOpened": "2024-10-14T12:49:30.305Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ClassTemplate.md",
-              "DocumentMoniker": "D:\\Files\\GitRepos\\SadUtils_Package.wiki\\Templates\\ClassTemplate.md",
-              "RelativeDocumentMoniker": "Templates\\ClassTemplate.md",
-              "ToolTip": "D:\\Files\\GitRepos\\SadUtils_Package.wiki\\Templates\\ClassTemplate.md",
-              "RelativeToolTip": "Templates\\ClassTemplate.md",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2024-10-14T13:39:40.148Z",
+              "IsPinned": true,
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "UnityDictionary.md",
-              "DocumentMoniker": "D:\\Files\\GitRepos\\SadUtils_Package.wiki\\Data\\UnityDictionary.md",
-              "RelativeDocumentMoniker": "Data\\UnityDictionary.md",
-              "ToolTip": "D:\\Files\\GitRepos\\SadUtils_Package.wiki\\Data\\UnityDictionary.md",
-              "RelativeToolTip": "Data\\UnityDictionary.md",
+              "Title": "ClassTemplate.md",
+              "DocumentMoniker": "D:\\Files\\GitRepos\\SadUtils_Package.wiki\\Templates\\ClassTemplate.md",
+              "RelativeDocumentMoniker": "Templates\\ClassTemplate.md",
+              "ToolTip": "D:\\Files\\GitRepos\\SadUtils_Package.wiki\\Templates\\ClassTemplate.md",
+              "RelativeToolTip": "Templates\\ClassTemplate.md",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2024-10-14T13:46:06.73Z",
+              "WhenOpened": "2024-10-14T13:39:40.148Z",
+              "IsPinned": true,
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnumTemplate.md",
+              "DocumentMoniker": "D:\\Files\\GitRepos\\SadUtils_Package.wiki\\Templates\\EnumTemplate.md",
+              "RelativeDocumentMoniker": "Templates\\EnumTemplate.md",
+              "ToolTip": "D:\\Files\\GitRepos\\SadUtils_Package.wiki\\Templates\\EnumTemplate.md",
+              "RelativeToolTip": "Templates\\EnumTemplate.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2024-10-15T12:06:45.784Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             }
           ]
         }
