@@ -1,7 +1,7 @@
 # Enum Name
-[Home](home) | [Source](link_to_original_script)
-*enum in: `namespace` /*
- *parent class: [name](link)*
+[Home](home) | [Source](link_to_original_script)  
+*enum in: `namespace`*  
+*parent class: [name](link)*
 
 ## Description
 Short Description.  

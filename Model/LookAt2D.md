@@ -1,6 +1,6 @@
 # Look At 2D
-[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/Model/LookAt2D.cs)
-*class in: `SadUtils` /*
+[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/Model/LookAt2D.cs)  
+*class in: `SadUtils`*
 
 ## Description
 A utility scripts for making 2D objects look at other objects.

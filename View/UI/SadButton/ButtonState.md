@@ -1,7 +1,7 @@
 # Enum Name
-[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/UI/SadButton.cs)
-*enum in: `SadUtils.UI` /*
- *parent class: [Sad Button](sadButton)*
+[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/UI/SadButton.cs)  
+*enum in: `SadUtils.UI`*  
+*parent class: [Sad Button](sadButton)*
 
 ## Description
 The different states a [Sad Button](sadButton) can be in.  

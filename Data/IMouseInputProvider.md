@@ -1,5 +1,5 @@
 # IMouseInputProvider
-[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/Data/Input/IMouseInputProvider.cs)
+[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/Data/Input/IMouseInputProvider.cs)  
 *class in: `SadUtils`*
 
 ## Description

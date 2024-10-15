@@ -1,5 +1,5 @@
 # Button Transitions
-[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/UI/Types/ButtonTransition.cs)
+[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/UI/Types/ButtonTransition.cs)  
 *enum in: `SadUtils.UI`*
 
 ## Description

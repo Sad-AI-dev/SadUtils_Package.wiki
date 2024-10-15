@@ -1,6 +1,6 @@
 # Pair<Key, Value>
-[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/Data/UnityDictionary.cs)
-*struct in: `SadUtils`
+[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/Data/UnityDictionary.cs)  
+*struct in: `SadUtils`*
 
 ## Description
 Internal struct used by the [UnityDictionary](unityDictionary).  

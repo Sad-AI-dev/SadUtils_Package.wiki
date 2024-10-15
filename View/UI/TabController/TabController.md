@@ -1,7 +1,7 @@
-# Class Name<T>
-[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/UI/TabController.cs)
-*class in: `SadUtils.UI` /*
- *Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)*  
+# Tab Controller
+[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/UI/TabController.cs)  
+*class in: `SadUtils.UI`*  
+*Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)*  
 
 ## Description
 Controller for UI elements which should be hidden or shown based on selected buttons.

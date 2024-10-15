@@ -1,7 +1,7 @@
 # Class Name<T>
-[Home](home) | [Source](link_to_original_script)
-*class in: `namespace` /*
- *Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)*  
+[Home](home) | [Source](link_to_original_script)  
+*class in: `namespace`*  
+*Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)*  
 *Implements interfaces: [Interface name](link), [other](link)*
 
 ## Description

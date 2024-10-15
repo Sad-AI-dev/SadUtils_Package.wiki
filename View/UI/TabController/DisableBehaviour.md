@@ -1,7 +1,7 @@
-# Enum Name
-[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/UI/TabController.cs)
-*enum in: `SadUtils.UI` /*
- *parent class: [Tab Controller](tabController)*
+# Disable Behaviour
+[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/UI/TabController.cs)  
+*enum in: `SadUtils.UI`*  
+*parent class: [Tab Controller](tabController)*
 
 ## Description
 The different behaviours that the [Tab Controller](tabController) can use.  

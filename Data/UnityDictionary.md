@@ -1,6 +1,6 @@
 # Unity Dictionary<Key, Value>
-[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/Data/UnityDictionary.cs)
-*class in: `SadUtils` /*
+[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/Data/UnityDictionary.cs)  
+*class in: `SadUtils`*  
 *Implements interfaces: [IDictionary](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2?view=net-8.0),
  [ISerializationCallbackReceiver](https://docs.unity3d.com/ScriptReference/ISerializationCallbackReceiver.html)*
 
@@ -29,10 +29,10 @@ Serialized contents of the dictionary, which is shown in the editor.
 - *public* **Count** *int* { get }  
 Returns the number of entries present in the dictionary.
 
-- *public* **Keys** *ICollection<Key>* { get }  
+- *public* **Keys** *ICollection\<Key\>* { get }  
 Returns a collection containing the keys from each pair present in the dictionary.
 
-- *public* **Value** *ICollection<Value>* { get }  
+- *public* **Value** *ICollection\<Value\>* { get }  
 Returns a collection containing the values from each pair present in the dictionary.
 
 - *public* **IsReadOnly** *bool* { get }  
@@ -55,7 +55,7 @@ An exception will be thrown if the given *pair* has a key which already exists w
 Removes a [Pair](pair) from the dictionary if one with a matching key exists.  
 Returns *True* if a matching key is found, otherwise returns *False*.
 
-- **Remove**(pair *KeyValuePair<Key, Value>*) returns *bool*  
+- **Remove**(pair *KeyValuePair\<Key, Value\>*) returns *bool*  
 Removes a [Pair](pair) from the dictionary if one with a matching key from the given *pair* exists.  
 Returns *True* if a matching key is found, otherwise returns *False*.
 

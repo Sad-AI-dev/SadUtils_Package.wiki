@@ -1,7 +1,7 @@
 # Sad Button
-[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/UI/SadButton.cs)
-*class in: `SadUtils.UI` /*
- *Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)*  
+[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/UI/SadButton.cs)  
+*class in: `SadUtils.UI`*  
+*Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)*  
 *Implements interfaces: [IPointerEnterHandler](https://docs.unity3d.com/Packages/com.unity.ugui@2.0/api/UnityEngine.EventSystems.IPointerEnterHandler.html),*
  *[IPointerExitHandler](https://docs.unity3d.com/Packages/com.unity.ugui@2.0/api/UnityEngine.EventSystems.IPointerExitHandler.html),*
  *[IPointerDownHandler](https://docs.unity3d.com/Packages/com.unity.ugui@2.0/api/UnityEngine.EventSystems.IPointerDownHandler.html),*
