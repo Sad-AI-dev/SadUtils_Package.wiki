@@ -33,6 +33,6 @@
 	- [Button Transition](buttonTransition)
 	- [Button Visual Data](buttonVisualData)
 
-- [Tab Controller](tabContoller)
+- [Tab Controller](tabController)
 	- [Disable Behaviour](disableBehaviour)
 </p></details>

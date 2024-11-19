@@ -7,6 +7,11 @@ A utility scripts for making 2D objects look at other objects.
 
 ## Public Methods
 
+- *static* **GetLookAtRotation**(origin *Vector3*, target *Vector3*) returns *Quaternion*  
+Calculates the rotation resulting in the positive x of a transform placed at *origin*
+ looking towards the *target*.  
+This calculation ignores the z dimension.
+
 - *static* **GetLookAtRotation**(origin *Transform*, position *Vector3*) returns *Quaternion*  
 Calculates the rotation resulting in the positive x of the *origin*
  looking towards the *position* when applied to the *origin*.  
