@@ -44,6 +44,10 @@ Only used when the *TextColorTint* [Button Transition](buttonTransition) is enab
 The duration of the target text's color transition.  
 Only used when the *TextColorTint* [Button Transition](buttonTransition) is enabled.
 
+- *public* **ignoreTimeScale** *bool*  
+Determines if a [Button Transition](buttonTransition) should ignore Unity's `Time.timeScale` value.  
+Only used when the *ColorTint* or *TextColorTint* [Button Transition](buttonTransition) is enabled.
+
 ## Public Methods
 
 - **CalculateTriggerHash**()  
