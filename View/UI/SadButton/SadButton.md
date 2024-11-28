@@ -58,9 +58,8 @@ This data cannot be read or written to during runtime.
 - *private* **onClick** *UnityEvent*  
 Unity Event which is invoked when the button is clicked.
 
-- *public* *event* **OnClick** *Action<SadButton>*  
-Event which is invoked when the button is clicked.  
-Passes the button clicked as a parameter in the event.
+- *public* *event* **OnClick** *Action*  
+Event which is invoked when the button is clicked.
 
 ## Public Methods
 

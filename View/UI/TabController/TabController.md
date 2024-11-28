@@ -8,6 +8,10 @@ Controller for UI elements which should be hidden or shown based on selected but
 
 ## Properties
 
+- *public* **OnTabChanged** *Action\<int\>*  
+Event which is invoked when a new tab is selected.  
+Passes the index of the new tab as a parameter.
+
 - *private* **tabButtons** *[SadButton](sadButton)[]*  
 The buttons which should control which tab content is visible.
 
@@ -19,6 +23,9 @@ The index of the tab that should be visible when this object is loaded.
 
 - *private* **disableBehaviour** *[DisableBehaviour](disableBehaviour)*  
 Determines how the script should react to being disabled.
+
+- *public* **CurrentIndex** *int* { get }  
+The index of the tab currently displayed.
 
 ## Public Methods
 
