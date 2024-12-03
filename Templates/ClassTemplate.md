@@ -9,6 +9,10 @@ Short Description.
 
 Picture goes here if applicable.
 
+Code Section:
+```cs
+```
+
 ## Constructors
 
 - **Class name**(parameter name *type*[= default value])

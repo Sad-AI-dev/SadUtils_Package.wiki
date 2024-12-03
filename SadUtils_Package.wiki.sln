@@ -31,7 +31,7 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UnityDictionary", "UnityDictionary", "{DE560C66-D6A0-4221-B674-F8A3A441A9B4}"
 	ProjectSection(SolutionItems) = preProject
 		Data\UnityDictionary\Pair.md = Data\UnityDictionary\Pair.md
-		Data\UnityDictionary.md = Data\UnityDictionary.md
+		Data\UnityDictionary\UnityDictionary.md = Data\UnityDictionary\UnityDictionary.md
 	EndProjectSection
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UI", "UI", "{B01108DE-DDE6-496D-9F79-9BF768C34D39}"
@@ -46,8 +46,6 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "SadButton", "SadButton", "{E044CCB9-30DE-4FB7-B391-921BA5A3BEA0}"
 	ProjectSection(SolutionItems) = preProject
 		View\UI\SadButton\ButtonState.md = View\UI\SadButton\ButtonState.md
-		View\UI\SadButton\ButtonTransition.md = View\UI\SadButton\ButtonTransition.md
-		View\UI\SadButton\ButtonVisualData.md = View\UI\SadButton\ButtonVisualData.md
 		View\UI\SadButton\SadButton.md = View\UI\SadButton\SadButton.md
 	EndProjectSection
 EndProject
@@ -55,6 +53,33 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TabController", "TabControl
 	ProjectSection(SolutionItems) = preProject
 		View\UI\TabController\DisableBehaviour.md = View\UI\TabController\DisableBehaviour.md
 		View\UI\TabController\TabController.md = View\UI\TabController\TabController.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Extensions", "Extensions", "{F7403456-131E-46C1-ABB8-19E8586C6F89}"
+	ProjectSection(SolutionItems) = preProject
+		Data\Extensions\EnumeratorExtensions.md = Data\Extensions\EnumeratorExtensions.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UI", "UI", "{D2C0E107-218A-444C-AE08-E7E6D2F547BC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Button", "Button", "{829F953E-007E-42DE-A90A-27589BDA371B}"
+	ProjectSection(SolutionItems) = preProject
+		Data\UI\Button\ButtonTransition.md = Data\UI\Button\ButtonTransition.md
+		Data\UI\Button\ButtonVisualData.md = Data\UI\Button\ButtonVisualData.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Popup", "Popup", "{10363FD7-C2FB-4FE7-82ED-28BBAF659D09}"
+	ProjectSection(SolutionItems) = preProject
+		Data\UI\Popup\PopupButtonData.md = Data\UI\Popup\PopupButtonData.md
+		Data\UI\Popup\PopupContentData.md = Data\UI\Popup\PopupContentData.md
+		Data\UI\Popup\PopupData.md = Data\UI\Popup\PopupData.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Popup", "Popup", "{8CF6D91B-C3BD-41C4-AA38-6DEFA0945BB4}"
+	ProjectSection(SolutionItems) = preProject
+		View\UI\Popup\Popup.md = View\UI\Popup\Popup.md
+		View\UI\Popup\PopupFactory.md = View\UI\Popup\PopupFactory.md
+		View\UI\Popup\PopupManager.md = View\UI\Popup\PopupManager.md
 	EndProjectSection
 EndProject
 Global
@@ -71,6 +96,11 @@ Global
 		{0D36D47D-E354-4BFC-A212-0A774D0632CF} = {C48ED035-3DEF-410A-BF09-1FE486D3B4A1}
 		{E044CCB9-30DE-4FB7-B391-921BA5A3BEA0} = {B01108DE-DDE6-496D-9F79-9BF768C34D39}
 		{DDC0A5E9-D313-45EE-BFC9-29B2850305B4} = {B01108DE-DDE6-496D-9F79-9BF768C34D39}
+		{F7403456-131E-46C1-ABB8-19E8586C6F89} = {6B54FD9B-6757-45E9-AC03-6AB779D18BCE}
+		{D2C0E107-218A-444C-AE08-E7E6D2F547BC} = {6B54FD9B-6757-45E9-AC03-6AB779D18BCE}
+		{829F953E-007E-42DE-A90A-27589BDA371B} = {D2C0E107-218A-444C-AE08-E7E6D2F547BC}
+		{10363FD7-C2FB-4FE7-82ED-28BBAF659D09} = {D2C0E107-218A-444C-AE08-E7E6D2F547BC}
+		{8CF6D91B-C3BD-41C4-AA38-6DEFA0945BB4} = {B01108DE-DDE6-496D-9F79-9BF768C34D39}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {1B71B3D4-D7AB-4C05-8364-CFC600B09E75}
