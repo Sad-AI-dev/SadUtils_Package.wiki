@@ -1,5 +1,5 @@
+[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/Model/LookAt2D.cs)
 # Look At 2D
-[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/Model/LookAt2D.cs)  
 *class in: `SadUtils`*
 
 ## Description

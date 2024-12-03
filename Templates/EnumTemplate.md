@@ -1,5 +1,5 @@
+[Home](home) | [Source](link_to_original_script)
 # Enum Name
-[Home](home) | [Source](link_to_original_script)  
 *enum in: `namespace`*  
 *parent class: [name](link)*
 

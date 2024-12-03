@@ -1,5 +1,5 @@
+[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/View/UI/Popup/PopupManager.cs)
 # Popup Manager
-[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/View/UI/Popup/PopupManager.cs)  
 *class in: `SadUtils.UI`*  
 *Inherits from: [Singleton](singleton)*
 

@@ -1,5 +1,5 @@
+[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/Data/Extensions/EnumerableExtensions.cs)
 # Enumerator Extensions
-[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/Data/Extensions/EnumerableExtensions.cs)  
 *class in: `SadUtils`*
 
 ## Description

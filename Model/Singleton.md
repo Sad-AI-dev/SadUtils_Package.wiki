@@ -1,5 +1,5 @@
+[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/Model/Singleton.cs)
 # Singleton<T>
-[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/Model/Singleton.cs)  
 *class in: `SadUtils`*  
 *Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)*  
 

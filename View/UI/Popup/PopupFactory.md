@@ -1,5 +1,5 @@
+[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/View/UI/Popup/PopupFactory.cs)
 # Popup Factory
-[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/View/UI/Popup/PopupFactory.cs)  
 *class in: `SadUtils.UI`*
 
 ## Description
@@ -39,7 +39,7 @@ Adds response buttons to the popup based on the given *buttons*.
 May be called multiple times for the same object.  
 Returns a reference to this object.
 
-- **AddLifeTime**(lifeTime *float*) returns *PopupFactory*  
+- **AddLifeTime**(lifeTime *float*, onLifeTimeExpire *Action* = *null*) returns *PopupFactory*  
 Sets a timer on the popup equal to *lifeTime* seconds.  
 Once the timer expires, the [Popup](popup) should destroy itself.  
 Returns a reference to this object.

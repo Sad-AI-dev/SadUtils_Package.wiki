@@ -1,5 +1,5 @@
+[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/Input/LegacyInput/LegacyInputProvider.cs)
 # Legacy Input Provider
-[Home](home) | [Source](https://github.com/Sad-AI-dev/SadUtils_Package/blob/main/Runtime/Input/LegacyInput/LegacyInputProvider.cs)  
 *class in: `SadUtils`*  
 *Implements interface: [IMouseInputProvider](iMouseInputProvider)*
 
