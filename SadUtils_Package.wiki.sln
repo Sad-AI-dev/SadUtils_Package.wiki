@@ -82,6 +82,16 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Popup", "Popup", "{8CF6D91B
 		View\UI\Popup\PopupManager.md = View\UI\Popup\PopupManager.md
 	EndProjectSection
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Articles", "Articles", "{0C0EDB79-CB84-42F1-B753-4B286BFA8184}"
+	ProjectSection(SolutionItems) = preProject
+		Articles\HowToPopupSystem.md = Articles\HowToPopupSystem.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "SystemPages", "SystemPages", "{C0BE0156-0B1C-42C3-93BB-A70C8F775942}"
+	ProjectSection(SolutionItems) = preProject
+		SystemPages\PopupSystem.md = SystemPages\PopupSystem.md
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -101,6 +111,8 @@ Global
 		{829F953E-007E-42DE-A90A-27589BDA371B} = {D2C0E107-218A-444C-AE08-E7E6D2F547BC}
 		{10363FD7-C2FB-4FE7-82ED-28BBAF659D09} = {D2C0E107-218A-444C-AE08-E7E6D2F547BC}
 		{8CF6D91B-C3BD-41C4-AA38-6DEFA0945BB4} = {B01108DE-DDE6-496D-9F79-9BF768C34D39}
+		{0C0EDB79-CB84-42F1-B753-4B286BFA8184} = {625E6B9D-D2F3-441C-B844-C30E5AF7993D}
+		{C0BE0156-0B1C-42C3-93BB-A70C8F775942} = {625E6B9D-D2F3-441C-B844-C30E5AF7993D}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {1B71B3D4-D7AB-4C05-8364-CFC600B09E75}
