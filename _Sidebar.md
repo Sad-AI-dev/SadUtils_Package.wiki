@@ -9,7 +9,7 @@
 
 - [Enumerator Extensions](enumeratorExtensions)
 
-- [I Mouse Input Receiver](iMouseInputReceiver)
+- [I Mouse Input Provider](iMouseInputProvider)
 
 - [Unity Dictionary](unityDictionary)
 	- [Pair](pair)

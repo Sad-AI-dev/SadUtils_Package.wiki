@@ -19,7 +19,7 @@ PopupData data = new PopupFactory()
 Adds a title to the popup.  
 Returns a reference to this object.
 
-- **AddContents**(contents *params [PopupContentData\[\]](popupContentData)*) returns *PopupFactory*  
+- **AddContents**(contents *params [PopupContentData](popupContentData)\[\]*) returns *PopupFactory*  
 Adds content to the popup based on the given *contents*.  
 May be called multiple times for the same object.  
 Returns a reference to this object.
